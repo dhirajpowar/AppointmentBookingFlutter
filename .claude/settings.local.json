@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dart analyze *)",
+      "Bash(echo \"DONE:$?\")",
+      "Bash(flutter devices *)",
+      "Bash(flutter run *)",
+      "Bash(Get-Content \"C:\\\\Users\\\\dhira\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--LabCorpTest\\\\a521da84-6aea-436a-af6c-c857caaa2876\\\\tasks\\\\bbbowbx62.output\" -Wait)",
+      "Bash(Select-String --line-buffered \"Launching|Installing|Syncing|Running|Error|error|Exception|FAILED|flutter:|To hot reload\")",
+      "Bash(echo \"EXIT:$?\")"
+    ]
+  }
+}
